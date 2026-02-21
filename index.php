@@ -7,42 +7,42 @@
 // 1. FUNÇÕES PARA TRATAR VARIÁVEIS E CASTING
 $dadoBruto = "150.50"; 
 // TODO: Converta a variável $dadoBruto para float (cast)
-$preco = null; 
+$preco = (float) $dadoBruto;
 
 $testeArray = ["PHP", "JavaScript", "HTML"];
 // TODO: Use a função is_array() para verificar se $testeArray é um array. 
-$eUmArray = null;
+$eUmArray = is_array ($preco);
 
 
 // 2. MATEMÁTICA E INCREMENTOS
 $idade = 17;
 // TODO: Use o incremento curto (++) para somar 1 à idade.
 // Digite o código abaixo:
-
+$idade++;
 
 $valorDecimal = 25.33;
 // TODO: Use a função ceil() para arredondar o valor acima para cima.
-$valorArredondado = null;
+$valorArredondado = ceil ($valorDecimal);
 
 // TODO: Use a função rand() para gerar um número aleatório entre 1 e 100.
-$numeroSorte = null;
+$numeroSorte = rand (1, 100);
 
 
 // 3. LIDANDO COM STRINGS
 $textoSujo = "   joão DA SILVA   ";
 // TODO: Use trim() para remover os espaços vazios do início e do fim de $textoSujo.
-$textoLimpo = "";
+$textoLimpo = trim ($textoSujo);
 
 // TODO: Use strtolower() para deixar tudo minúsculo e depois ucwords() para deixar as primeiras letras maiúsculas.
-$nomeFormatado = "";
+$nomeFormatado = ucwords(strtolower($textoLimpo));
 
 $frase = "Eu gosto de Java";
 // TODO: Use str_replace() para trocar a palavra 'Java' por 'PHP' na variável $frase.
-$fraseCorrigida = "";
+$fraseCorrigida = str_replace ('Java', 'php', $frase);
 
 $listaCompras = "Arroz,Feijão,Batata,Carne";
 // TODO: Use explode() para quebrar essa string usando a vírgula (',') como separador e transformar num Array.
-$arrayCompras = [];
+$arrayCompras = explode(',', $listaCompras);
 
 ?>
 
